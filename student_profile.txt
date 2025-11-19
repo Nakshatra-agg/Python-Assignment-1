@@ -1,0 +1,12 @@
+----------------------------------------
+        STUDENT PROFILE SYSTEM          
+----------------------------------------
+Name:            Nakshatra Aggarwal
+Roll No:         2501227006
+Course:          BCA Cyber Security
+University:      KR Mangalam University
+City:            New Delhi
+Age:             18
+Hobby:           Playing Cricket
+----------------------------------------
+Welcome to Python Programming !
